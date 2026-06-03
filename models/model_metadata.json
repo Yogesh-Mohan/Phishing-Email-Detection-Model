@@ -1,0 +1,46 @@
+{
+  "dataset_shape": [
+    11055,
+    30
+  ],
+  "features": [
+    "having_ip_address",
+    "url_length",
+    "shortining_service",
+    "having_at_symbol",
+    "double_slash_redirecting",
+    "prefix_suffix",
+    "having_sub_domain",
+    "sslfinal_state",
+    "domain_registration_length",
+    "favicon",
+    "port",
+    "https_token",
+    "request_url",
+    "url_of_anchor",
+    "links_in_tags",
+    "sfh",
+    "submitting_to_email",
+    "abnormal_url",
+    "redirect",
+    "on_mouseover",
+    "rightclick",
+    "popupwindow",
+    "iframe",
+    "age_of_domain",
+    "dnsrecord",
+    "web_traffic",
+    "page_rank",
+    "google_index",
+    "links_pointing_to_page",
+    "statistical_report"
+  ],
+  "classes": [
+    -1,
+    1
+  ],
+  "train_size": 7738,
+  "test_size": 3317,
+  "random_forest_accuracy": 0.9644256858607175,
+  "logistic_regression_accuracy": 0.9249321676213446
+}
